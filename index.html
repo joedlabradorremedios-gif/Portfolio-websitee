@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal Portfolio of Joed L. Remedios - BSIT Student & Web Developer" />
+  <title>Joed L. Remedios | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Joed<span>.dev</span></a>
+
+      <nav class="nav" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects &amp; Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode" title="Toggle Theme">
+          <span id="theme-icon">🌙</span>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open Navigation Menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Joed L. Remedios</h1>
+          <h2>BSIT Student &amp; Full-Stack Web Developer</h2>
+          <p class="hero-desc">
+            I design and build clean, responsive web applications and software systems focused on usability, performance, and practical problem-solving.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <!-- Replace src with assets/images/profile.jpg -->
+          <img
+            src="assets/images/profile.jpg"
+            alt="Portrait photo of Joed L. Remedios"
+            class="hero-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>About Me</h2>
+          <p>Background, academic focus, and development philosophy</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I am a Bachelor of Science in Information Technology (BSIT) student at Caraga State University with hands-on experience in web systems, database modeling, and data structures.
+            </p>
+            <p>
+              From crafting responsive frontend interfaces with HTML, CSS, JavaScript, and Nuxt.js to structuring backend APIs with NestJS and Prisma, I enjoy turning real-world workflows into reliable digital tools.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="info-card">
+              <h3>Education</h3>
+              <p><strong>BS in Information Technology</strong><br />Caraga State University</p>
+            </div>
+            <div class="info-card">
+              <h3>Core Focus</h3>
+              <p>Responsive Web Systems, UI/UX Design, Software Engineering &amp; Data Structures</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications & Credentials -->
+        <div class="certifications-wrapper">
+          <div class="certifications-header">
+            <h3>Certifications &amp; Credentials</h3>
+            <p>Verified Sololearn course completions</p>
+          </div>
+
+          <div class="certifications-grid">
+            <article class="cert-card">
+              <a href="assets/images/cert-html.jpg" target="_blank" rel="noopener noreferrer">
+                <img
+                  src="assets/images/cert-html.jpg"
+                  alt="Sololearn Course Certificate for Introduction to HTML"
+                  class="cert-img"
+                />
+              </a>
+              <div class="cert-body">
+                <h4>Introduction to HTML</h4>
+                <p>Sololearn &bull; Issued 25 Sept, 2026</p>
+              </div>
+            </article>
+
+            <article class="cert-card">
+              <a href="assets/images/cert-css.jpg" target="_blank" rel="noopener noreferrer">
+                <img
+                  src="assets/images/cert-css.jpg"
+                  alt="Sololearn Course Certificate for Introduction to CSS"
+                  class="cert-img"
+                />
+              </a>
+              <div class="cert-body">
+                <h4>Introduction to CSS</h4>
+                <p>Sololearn &bull; Issued 03 Oct, 2026</p>
+              </div>
+            </article>
+
+            <article class="cert-card">
+              <a href="assets/images/cert-js.jpg" target="_blank" rel="noopener noreferrer">
+                <img
+                  src="assets/images/cert-js.jpg"
+                  alt="Sololearn Course Certificate for Introduction to JavaScript"
+                  class="cert-img"
+                />
+              </a>
+              <div class="cert-body">
+                <h4>Introduction to JavaScript</h4>
+                <p>Sololearn &bull; Issued 16 Oct, 2026</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & Skills Section -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Projects</h2>
+          <p>Selected academic and personal software builds</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <img
+              src="https://placehold.co/600x360/1E2761/FFFFFF?text=Student+Info+Portal"
+              alt="Screenshot of Student Information Website"
+              class="project-img"
+            />
+            <div class="project-body">
+              <div class="tags">
+                <span class="tag">Nuxt.js</span>
+                <span class="tag">Vue</span>
+                <span class="tag">CSS3</span>
+              </div>
+              <h3>Student Information Website</h3>
+              <p>A modular, component-based web application demonstrating reusable UI cards, dynamic routing, and responsive layouts.</p>
+              <div class="project-links">
+                <a href="https://github.com/joedlabradorremedios-gif" target="_blank" rel="noopener noreferrer">GitHub Repo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <img
+              src="https://placehold.co/600x360/2B3A8C/FFFFFF?text=Jeepney+Passenger+Counter"
+              alt="Screenshot of Jeepney Passenger Counter Web App"
+              class="project-img"
+            />
+            <div class="project-body">
+              <div class="tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <h3>Jeepney Passenger Counter</h3>
+              <p>A lightweight browser utility designed for quick commuter boarding and alighting logs with instant tally persistence.</p>
+              <div class="project-links">
+                <a href="https://github.com/joedlabradorremedios-gif" target="_blank" rel="noopener noreferrer">GitHub Repo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <img
+              src="https://placehold.co/600x360/141B46/FFFFFF?text=My+Notepad+Web+App"
+              alt="Screenshot of My Notepad Browser Application"
+              class="project-img"
+            />
+            <div class="project-body">
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">LocalStorage</span>
+                <span class="tag">Responsive UI</span>
+              </div>
+              <h3>My Notepad Web App</h3>
+              <p>A distraction-free browser note-taking application featuring local storage auto-save, note search, and clean typography.</p>
+              <div class="project-links">
+                <a href="https://github.com/joedlabradorremedios-gif" target="_blank" rel="noopener noreferrer">GitHub Repo &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Technical Skills -->
+        <div class="skills-wrapper">
+          <div class="section-header">
+            <h2>Technical Skills</h2>
+            <p>Languages, frameworks, and tools I work with</p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3>Frontend</h3>
+              <ul class="skill-list">
+                <li>HTML5 &amp; Semantic Markup</li>
+                <li>CSS3 (Grid, Flexbox, Media Queries)</li>
+                <li>JavaScript (ES6+)</li>
+                <li>Nuxt.js / Vue.js</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Backend &amp; Programming</h3>
+              <ul class="skill-list">
+                <li>NestJS &amp; Prisma ORM</li>
+                <li>SQL &amp; Relational Databases</li>
+                <li>C &amp; Java</li>
+                <li>Python (OpenCV / ML Basics)</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Tools &amp; Workflow</h3>
+              <ul class="skill-list">
+                <li>Git &amp; GitHub</li>
+                <li>Visual Studio Code</li>
+                <li>Figma (Wireframing &amp; UI)</li>
+                <li>Vercel Deployment</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Get In Touch</h2>
+          <p>
+            Interested in collaborating on a project, OJT opportunities, or web development inquiries? Send a message or connect via GitHub.
+          </p>
+          <ul class="contact-details">
+            <li><strong>Location:</strong> Butuan City, Philippines</li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/joedlabradorremedios-gif" target="_blank" rel="noopener noreferrer">github.com/joedlabradorremedios-gif</a></li>
+            <li><strong>Email:</strong> <a href="mailto:joed.remedios@example.com">joed.remedios@example.com</a></li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Juan Dela Cruz" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="juan@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Joed L. Remedios. All rights reserved.</p>
+      <a href="#home" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
